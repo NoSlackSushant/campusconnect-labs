@@ -148,7 +148,7 @@ To run without Docker, plus tests and operator commands, see [docs/DEVELOPING.md
 
 | GitHub | Built |
 |---|---|
-| [@sushant-mishra-dtu](https://github.com/sushant-mishra-dtu) | RTL challenges and testbenches, lab node agent, ESP32 examiner firmware, iCE40 flow |
+| [@NoSlackSushant](https://github.com/NoSlackSushant) | RTL challenges and testbenches, lab node agent, ESP32 examiner firmware, iCE40 flow |
 | [@natyavidhan](https://github.com/natyavidhan) | Server: schema, API, booking and verdict verification, WebSocket hub |
 | [@agrwljinal](https://github.com/agrwljinal) | Web: app shell and design system, challenges, Verilog editor and live console, home dashboard |
 | [@jazzz7468-eng](https://github.com/jazzz7468-eng) | Web: labs and booking, profiles, proof page, network graph; docs and demo |
